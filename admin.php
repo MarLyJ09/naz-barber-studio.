@@ -65,7 +65,7 @@ $status = $_GET['status'] ?? '';
     <div class="container mt-4 mb-5">
         <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-3">
             <div class="d-flex align-items-center gap-3">
-                <img src="logo.jpeg" alt="Logo Naz Barber Studio" class="brand-logo">
+                <img src="logo.jpg" alt="Logo Naz Barber Studio" class="brand-logo">
                 <div>
                     <h2 class="brand-title m-0 fs-3">Naz Barber Studio</h2>
                     <span class="badge bg-secondary text-uppercase">Panel Ejecutivo • <?= htmlspecialchars($_SESSION['admin_usuario']) ?></span>
